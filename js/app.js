@@ -1,8 +1,4 @@
-/**
- * Siberuna - Master Application Controller & Router
- * Mengatur navigasi Single Page Application (SPA),
- * sistem toast, modal level up, pengaturan profil, dan interaksi UI global.
- */
+
 
 class SiberunaApp {
   constructor() {

@@ -70,7 +70,6 @@ class SiberunaApp {
     if (window.lucide) window.lucide.createIcons();
   }
 
-  // Router SPA berbasis URL Hash
   initRouter() {
     window.addEventListener("hashchange", () => {
       const hash = window.location.hash.replace("#", "") || "home";
